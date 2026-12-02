@@ -1,9 +1,6 @@
 <h1 align="center">Kanad Bajpai</h1>
 <p align="center">Software Engineer · Systems Programming · Backend · Applied AI</p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/kanadbajpai/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-</p>
 
 ---
 
